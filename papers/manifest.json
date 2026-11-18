@@ -1,0 +1,23 @@
+{
+  "waves": {
+    "3A1-wave-basics": [],
+    "3A2-wave-types": [],
+    "3B1-phase-superposition": [],
+    "3B2-stationary-waves": [],
+    "3B3-diffraction-grating": [],
+    "3B3-huygens-principle": [],
+    "3B4-interference": [],
+    "3C12-refraction-tir": [],
+    "3C3-polarisation-intensity": [],
+    "3D1-wave-particle-duality": [],
+    "3D2-photoelectric-effect": [],
+    "3D3-electron-diffraction": [
+      {
+        "name": "Physics - Oct 2024",
+        "qp": "qp.png",
+        "ms": "ms.png"
+      }
+    ],
+    "3D4-energy-levels": []
+  }
+}
