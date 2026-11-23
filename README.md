@@ -27,6 +27,18 @@
 | 3D3-electron-diffraction | Electron diffraction |
 | 3D4-energy-levels | Atomic electron energies |
 
+## Chapters and paper folders
+    papers/waves/<topic folder>/<paper folder>/qp.png + ms.png      (Physics P1: Waves)
+    papers/moments/<topic folder>/<paper folder>/qp.png + ms.png    (Mechanics M1: Moments)
+
+| Moments folder | Topic |
+|---|---|
+| M1-1-resultant-moments | Moments and resultant moments |
+| M1-2-equilibrium | Equilibrium of a rod |
+| M1-3-centre-of-mass | Centre of mass |
+
+If extra papers do not show: serve the site over http (`npx serve`), run `node build-manifest.js` in the folder that contains `papers/`, check the folder names match exactly, then hard refresh (Ctrl+Shift+R).
+
 ## What is .gitkeep?
 Git does not store empty folders, so an empty file called `.gitkeep` keeps each folder in the repository.
 It does nothing else. Delete it once the folder has real files.
