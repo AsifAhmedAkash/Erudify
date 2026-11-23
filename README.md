@@ -1,4 +1,7 @@
-# Waves study site
+# Study site
+
+Structure and how to add chapters: see **AUTHORING.md**. Extra past papers: see below.
+
 
 ## Adding past papers
     papers/waves/3A1-wave-basics/June 2021 Q2 mark 3/qp.png   (question)
