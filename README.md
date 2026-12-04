@@ -42,6 +42,22 @@ Structure and how to add chapters: see **AUTHORING.md**. Extra past papers: see 
 
 If extra papers do not show: serve the site over http (`npx serve`), run `node build-manifest.js` in the folder that contains `papers/`, check the folder names match exactly, then hard refresh (Ctrl+Shift+R).
 
+| Electricity folder | Topic |
+|---|---|
+| 4A1-electric-current | Electric current |
+| 4A2-energy-transfer | Electrical energy transfer: emf and pd |
+| 4A3-current-voltage | Resistance and I-V characteristics |
+| 4A4-resistivity | Resistivity |
+| 4A5-conduction | Conduction and the drift velocity |
+| 4A6-semiconductors | Semiconductors, sensors and superconductivity |
+| 4B1-series-parallel | Series and parallel circuits |
+| 4B2-kirchhoff | Kirchhoff's laws |
+| 4B3-potential-dividers | Potential dividers |
+| 4B4-emf-internal-resistance | emf and internal resistance |
+| 4B5-electrical-power | Power in electric circuits |
+
+Extra papers go in `papers/electricity/<topic folder>/<paper folder>/qp.png + ms.png`.
+
 ## What is .gitkeep?
 Git does not store empty folders, so an empty file called `.gitkeep` keeps each folder in the repository.
 It does nothing else. Delete it once the folder has real files.
